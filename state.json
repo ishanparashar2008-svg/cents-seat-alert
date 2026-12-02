@@ -16,6 +16,10 @@
       "open": false,
       "state": "NOT LONGER AVAILABLE"
     },
+    "CENT@HOME|Università Ca' Foscari Venezia|VENEZIA|17/12/2026": {
+      "open": false,
+      "state": "NOT LONGER AVAILABLE"
+    },
     "CENT@HOME|Sapienza Università di Roma|ROMA|12/01/2027": {
       "open": false,
       "state": "NOT LONGER AVAILABLE"
@@ -27,5 +31,5 @@
   },
   "failures": 0,
   "lastUrgentAt": null,
-  "lastHeartbeat": "2026-12-01"
+  "lastHeartbeat": "2026-12-02"
 }
